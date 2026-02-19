@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Wedding Surprise</title>
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg,#ff9a9e,#fad0c4);
+    text-align:center;
+    padding-top:100px;
+    color:#fff;
+}
+.container{
+    background:rgba(0,0,0,0.25);
+    padding:40px;
+    border-radius:20px;
+    display:inline-block;
+}
+button{
+    padding:15px 30px;
+    margin:15px;
+    font-size:18px;
+    border:none;
+    border-radius:12px;
+    cursor:pointer;
+    transition:0.3s;
+}
+button:hover{
+    transform:scale(1.1);
+}
+.food{background:#28a745;color:white;}
+.party{background:#ff9800;color:white;}
+.message{
+    margin-top:30px;
+    font-size:20px;
+    font-weight:bold;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+<h1>🎊 Wedding Surprise 🎊</h1>
+<p>Select your option 😎</p>
+
+<button class="food" onclick="showFood()">🍽 Food Menu</button>
+<button class="party" onclick="showParty()">🥂 Party Menu</button>
+
+<div class="message" id="msg"></div>
+</div>
+
+<script>
+function showFood(){
+document.getElementById("msg").innerHTML=
+"✨ Special food is waiting for a special person like YOU ❤️<br><br>Join us to celebrate the wedding ceremony to know the food menu 🎉";
+}
+
+function showParty(){
+document.getElementById("msg").innerHTML=
+"⚠ Alcohol is injurious to health 😇<br><br>So welcome drink available 😉😜";
+}
+</script>
+
+</body>
+</html>
